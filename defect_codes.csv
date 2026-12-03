@@ -1,0 +1,6 @@
+defect_code,defect_name,defect_category,severity
+D01,Cold Solder Joint,Soldering,High
+D02,Misaligned Component,Placement,Medium
+D03,PCB Micro-Crack,Board Damage,Critical
+D04,Connector Pin Bent,Mechanical,Low
+D05,Display Dead Pixel,Component Fault,High

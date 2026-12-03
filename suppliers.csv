@@ -1,0 +1,5 @@
+supplier_id,supplier_name,region,tier_rating
+S01,Apex Circuits India,Chennai,Tier 1
+S02,Delta Components,Bengaluru,Tier 1
+S03,Orion Connectors,Pune,Tier 2
+S04,Vanguard Displays,Shenzhen,Tier 2
